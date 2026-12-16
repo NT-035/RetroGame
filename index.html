@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomboid</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- De game wordt op een klein canvas (320x180) getekend en daarna groot geschaald: echte retro pixels -->
+    <canvas id="game" width="320" height="180"></canvas>
+
+    <!-- Volgorde is belangrijk: eerst de bouwstenen, als laatste main.js die alles start -->
+    <script src="js/config.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/font.js"></script>
+    <script src="js/sprites.js"></script>
+    <script src="js/sound.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/gore.js"></script>
+    <script src="js/bullet.js"></script>
+    <script src="js/pickup.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/zombie.js"></script>
+    <script src="js/boss.js"></script>
+    <script src="js/highscores.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/logo.js"></script>
+    <script src="js/loading.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

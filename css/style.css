@@ -1,0 +1,20 @@
+html,
+body {
+    margin: 0;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+    cursor: none; /* geen muis op de arcadekast */
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+canvas {
+    /* Zorgt dat pixels scherp blijven bij het opschalen (geen wazige randen) */
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
